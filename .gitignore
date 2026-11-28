@@ -1,0 +1,20 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+Mobile/.idea/
+Mobile/android/.gradle/
+Mobile/android/local.properties
+
+# OS
+Thumbs.db
+.DS_Store
